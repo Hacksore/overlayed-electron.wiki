@@ -1,4 +1,4 @@
-Overlayed in its current architecture has three separate code repo dependencies, which could improve in the future.
+Overlayed in its current architecture has three separate code repo dependencies, which most likely will improve as the project continues.
 
 - [overlayed](https://github.com/Hacksore/overlayed) - This is the react/electron application
 - [overlayed-api](https://github.com/Hacksore/overlayed-api) - This is Cloudflare worker REST API for generating tokens
